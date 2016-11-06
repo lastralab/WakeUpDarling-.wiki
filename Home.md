@@ -1,1 +1,1 @@
-Welcome to the WakeUpDarling- wiki!
+Go to Sim
